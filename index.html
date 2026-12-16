@@ -534,7 +534,7 @@
         </h2>
         <div class="w-12 h-[1px] bg-morandi-sand mx-auto my-5"></div>
         <p class="font-tc text-xs sm:text-sm text-morandi-taupe tracking-wider leading-relaxed">
-          為方便為您安排舒適的座位與餐點，敬請於 <span class="no-wrap font-medium text-morandi-charcoal">2027年05月15日</span> 前填寫回覆
+          為方便為您安排舒適的座位與餐點，敬請於 <span class="no-wrap font-medium text-morandi-ink">2027 年 05 月 12 日</span> 前填寫回覆
         </p>
       </div>
 
@@ -562,15 +562,15 @@
               name="entry.494312236"
               value=""
               required
-              placeholder="請輸入您的真實姓名"
+              autocomplete="name"
               class="wedding-input text-sm"
             />
           </div>
 
-          <!-- 2. 賓客身分 RELATIONSHIP (entry.513249404) — 下拉選單保持純中文 -->
+          <!-- 2. 與新人的關係 RELATIONSHIP (entry.513249404) — 下拉選單保持純中文 -->
           <div>
             <label for="field-relationship" class="block text-sm font-medium text-morandi-charcoal tracking-wider mb-2">
-              賓客身分 <span class="font-en text-xs uppercase tracking-[0.18em] text-morandi-sandDark ml-1">RELATIONSHIP</span>
+              與新人的關係 <span class="font-en text-xs uppercase tracking-[0.18em] text-morandi-sandDark ml-1">RELATIONSHIP</span>
               <span class="text-morandi-sandDark ml-0.5">*</span>
             </label>
             <select
@@ -579,12 +579,13 @@
               required
               class="wedding-input text-sm"
             >
-              <option value="" selected disabled>請選擇賓客身分</option>
-              <option value="男方親友">男方親友</option>
-              <option value="男方好友">男方好友</option>
-              <option value="女方親友">女方親友</option>
-              <option value="女方好友">女方好友</option>
-              <option value="雙方共同好友">雙方共同好友</option>
+              <option value="" selected disabled></option>
+              <option value="男方家人親戚">男方家人親戚</option>
+              <option value="男方同事">男方同事</option>
+              <option value="男方同學好友">男方同學好友</option>
+              <option value="女方家人親戚">女方家人親戚</option>
+              <option value="女方同事">女方同事</option>
+              <option value="女方同學好友">女方同學好友</option>
             </select>
           </div>
 
@@ -600,28 +601,24 @@
               required
               class="wedding-input text-sm"
             >
-              <option value="" selected disabled>請選擇是否出席午宴</option>
+              <option value="" selected disabled></option>
               <option value="🎉 一定出席，期待與新人相見！">🎉 一定出席，期待與新人相見！</option>
-              <option value="💌 無法出席，獻上最誠摯的祝福">💌 無法出席，獻上最誠摯的祝福</option>
+              <option value="💌 無法出席，送上最誠摯的祝福">💌 無法出席，送上最誠摯的祝福</option>
             </select>
           </div>
 
-          <!-- 4. 參加午宴人數 NUMBER OF GUESTS (entry.1129695538) -->
+          <!-- 4. 參加午宴人數 NUMBER OF GUESTS (entry.1129695538) - 簡答題 -->
           <div>
             <label for="field-guests" class="block text-sm font-medium text-morandi-charcoal tracking-wider mb-2">
               參加午宴人數 <span class="font-en text-xs uppercase tracking-[0.18em] text-morandi-sandDark ml-1">NUMBER OF GUESTS</span>
               <span class="text-morandi-sandDark ml-0.5">*</span>
             </label>
             <input
-              type="number"
+              type="text"
               id="field-guests"
               name="entry.1129695538"
               value=""
-              min="0"
-              max="20"
-              step="1"
               required
-              placeholder="若不克出席請填寫 0"
               class="wedding-input text-sm"
             />
           </div>
@@ -639,12 +636,12 @@
                 disabled
                 class="wedding-input text-sm"
               >
-                <option value="" selected disabled>請選擇飲食需求</option>
-                <option value="無特殊需求（一般葷食）">無特殊需求（一般葷食）</option>
-                <option value="全素 / 蛋奶素">全素 / 蛋奶素</option>
+                <option value="" selected disabled></option>
+                <option value="無特殊需求(一般葷食)">無特殊需求(一般葷食)</option>
+                <option value="全素/蛋奶素">全素/蛋奶素</option>
                 <option value="不吃牛肉">不吃牛肉</option>
-                <option value="海鮮 / 甲殼類過敏">海鮮 / 甲殼類過敏</option>
-                <option value="其他飲食禁忌（請於祝福留言註明）">其他飲食禁忌（請於祝福留言註明）</option>
+                <option value="海鮮/甲殼類過敏">海鮮/甲殼類過敏</option>
+                <option value="其他飲食禁忌(請於祝福留言註明)">其他飲食禁忌(請於祝福留言註明)</option>
               </select>
             </div>
 
@@ -659,19 +656,19 @@
                 disabled
                 class="wedding-input text-sm"
               >
-                <option value="" selected disabled>請選擇兒童椅需求數量</option>
-                <option value="0">不需要兒童椅</option>
-                <option value="1">需要 1 張兒童椅</option>
-                <option value="2">需要 2 張兒童椅</option>
-                <option value="3">需要 3 張以上兒童椅</option>
+                <option value="" selected disabled></option>
+                <option value="不需要">不需要</option>
+                <option value="需要 1 張兒童椅">需要 1 張兒童椅</option>
+                <option value="需要 2 張兒童椅">需要 2 張兒童椅</option>
+                <option value="需要 3 張以上（請於備註說明）">需要 3 張以上（請於備註說明）</option>
               </select>
             </div>
           </div>
 
-          <!-- 7. 喜帖寄送方式 INVITATION PREFERENCE (entry.392792148) — 純中文下拉選單 -->
+          <!-- 7. 是否需要寄送電子喜帖 E-INVITATION NEEDED (entry.392792148) — 純中文下拉選單 -->
           <div>
             <label for="field-invitation" class="block text-sm font-medium text-morandi-charcoal tracking-wider mb-2">
-              喜帖寄送方式 <span class="font-en text-xs uppercase tracking-[0.18em] text-morandi-sandDark ml-1">INVITATION PREFERENCE</span>
+              是否需要寄送電子喜帖 <span class="font-en text-xs uppercase tracking-[0.18em] text-morandi-sandDark ml-1">E-INVITATION NEEDED</span>
               <span class="text-morandi-sandDark ml-0.5">*</span>
             </label>
             <select
@@ -686,31 +683,30 @@
             </select>
           </div>
 
-          <!-- 8. 電子信箱 / 聯絡資訊 EMAIL / CONTACT (entry.1773855168) -->
+          <!-- 8. 電子信箱 EMAIL ADDRESS (entry.1773855168) -->
           <div>
             <label for="field-contact" class="block text-sm font-medium text-morandi-charcoal tracking-wider mb-2">
-              電子信箱 / 聯絡資訊 <span class="font-en text-xs uppercase tracking-[0.18em] text-morandi-sandDark ml-1">EMAIL / CONTACT</span>
+              電子信箱 <span class="font-en text-xs uppercase tracking-[0.18em] text-morandi-sandDark ml-1">EMAIL ADDRESS</span>
             </label>
             <input
-              type="text"
+              type="email"
               id="field-contact"
               name="entry.1773855168"
               value=""
-              placeholder="請填寫電子信箱、手機號碼或紙本寄送地址"
+              autocomplete="email"
               class="wedding-input text-sm"
             />
           </div>
 
-          <!-- 9. 給新人的祝福留言 MESSAGE TO THE COUPLE (entry.1543101445) -->
+          <!-- 9. 給新人的祝福 BLESSINGS FOR THE COUPLE (entry.1543101445) -->
           <div>
             <label for="field-message" class="block text-sm font-medium text-morandi-charcoal tracking-wider mb-2">
-              給新人的祝福留言 <span class="font-en text-xs uppercase tracking-[0.18em] text-morandi-sandDark ml-1">MESSAGE TO THE COUPLE</span>
+              給新人的祝福 <span class="font-en text-xs uppercase tracking-[0.18em] text-morandi-sandDark ml-1">BLESSINGS FOR THE COUPLE</span>
             </label>
             <textarea
               id="field-message"
               name="entry.1543101445"
               rows="3"
-              placeholder="寫下想對 YU CHI & YU PING 說的話..."
               class="wedding-input text-sm resize-none"
             ></textarea>
           </div>
@@ -837,6 +833,7 @@
       // ==========================================
       // 3. 智能表單條件顯示邏輯：
       //    僅當「參加午宴人數 (entry.1129695538)」> 0 時顯示「飲食需求」與「是否需要兒童椅」
+      //    支援簡答題輸入（自動提取半形或全形阿拉伯數字判斷是否 > 0）
       // ==========================================
       const guestsInput = document.getElementById('field-guests');
       const attendanceSelect = document.getElementById('field-attendance');
@@ -844,9 +841,18 @@
       const dietarySelect = document.getElementById('field-dietary');
       const highchairSelect = document.getElementById('field-highchair');
 
+      function extractGuestCount(text) {
+        if (!text) return 0;
+        // 將全形數字轉換為半形數字
+        const normalized = text.replace(/[０-９]/g, function (ch) {
+          return String.fromCharCode(ch.charCodeAt(0) - 0xfee0);
+        });
+        const match = normalized.match(/\d+/);
+        return match ? parseInt(match[0], 10) : 0;
+      }
+
       function toggleBanquetFields() {
-        const rawVal = guestsInput.value.trim();
-        const guestCount = rawVal === '' ? 0 : Number(rawVal);
+        const guestCount = extractGuestCount(guestsInput.value.trim());
 
         if (!Number.isNaN(guestCount) && guestCount > 0) {
           conditionalGroup.classList.remove('hidden-field');
@@ -878,7 +884,7 @@
           if (attendanceSelect.value.includes('無法出席')) {
             guestsInput.value = '0';
             toggleBanquetFields();
-          } else if (guestsInput.value === '0') {
+          } else if (extractGuestCount(guestsInput.value.trim()) === 0) {
             guestsInput.value = '';
             toggleBanquetFields();
           }
